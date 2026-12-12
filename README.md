@@ -1,6 +1,6 @@
 # Plex Media Server
 
-> Version: `1.43.5.11079-b3b13e506-amd64` | Image: `plexinc/pms-docker:1.43.5.11079-b3b13e506-amd64` | Upstream: https://github.com/plexinc/pms-docker
+> Version: `1.43.6.11212-fa660d0cd-amd64` | Image: `plexinc/pms-docker:1.43.6.11212-fa660d0cd-amd64` | Upstream: https://github.com/plexinc/pms-docker
 
 Central media streaming server for the homelab, running directly on the QNAP NAS host alongside primary media storage and an NVIDIA GPU for hardware-accelerated transcoding.
 
